@@ -1,0 +1,3 @@
+APP_NAME=DevOpsProject
+APP_VERSION=1.0
+ENVIRONMENT=development
